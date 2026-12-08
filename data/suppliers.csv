@@ -1,0 +1,6 @@
+supplier_id,supplier_name,region,avg_lead_time_days,reliability_score,min_order_qty,cold_chain_certified
+SUP-001,Deccan Pharma Distributors,Pune,3,0.96,100,True
+SUP-002,Western BioSupply Co.,Mumbai,5,0.91,150,True
+SUP-003,Sahyadri Generic Hub,Nashik,7,0.87,200,False
+SUP-004,National Essential Meds Corp,Nagpur,10,0.82,250,True
+SUP-005,Coastal MedLogistics,Konkan,14,0.74,120,True

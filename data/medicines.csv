@@ -1,0 +1,17 @@
+medicine_id,medicine_name,category,unit,unit_cost_usd,requires_cold_chain,essential_tier,primary_supplier_id,shelf_life_days
+MED-001,Amoxicillin 500mg,Antibiotic,capsules,0.18,False,Critical,SUP-001,730
+MED-002,Metformin 500mg,Antidiabetic,tablets,0.09,False,Essential,SUP-001,900
+MED-003,Insulin Glargine 100U/mL,Antidiabetic,vials,14.5,True,Critical,SUP-002,540
+MED-004,ORS Oral Rehydration Salts,Pediatric/ORS,packets,0.25,False,Critical,SUP-003,1095
+MED-005,Paracetamol 500mg,Analgesic,tablets,0.04,False,Standard,SUP-001,1095
+MED-006,Azithromycin 250mg,Antibiotic,tablets,0.42,False,Essential,SUP-002,730
+MED-007,Ceftriaxone 1g Injection,Antibiotic,vials,2.85,False,Critical,SUP-002,730
+MED-008,Salbutamol 100mcg Inhaler,Respiratory,inhalers,3.4,False,Critical,SUP-004,730
+MED-009,Amlodipine 5mg,Cardiovascular,tablets,0.07,False,Essential,SUP-003,900
+MED-010,Oxytocin 10IU Injection,Maternal Health,ampoules,1.95,True,Critical,SUP-005,540
+MED-011,Rifampicin 150mg,Antitubercular,capsules,0.31,False,Essential,SUP-004,730
+MED-012,Artemether-Lumefantrine,Antimalarial,tablets,0.95,False,Critical,SUP-005,730
+MED-013,Furosemide 40mg,Cardiovascular,tablets,0.08,False,Essential,SUP-003,900
+MED-014,Epinephrine 1mg/mL,Emergency,ampoules,3.1,False,Critical,SUP-002,540
+MED-015,Zinc Sulfate 20mg,Pediatric/ORS,tablets,0.06,False,Essential,SUP-003,1095
+MED-016,Atorvastatin 20mg,Cardiovascular,tablets,0.14,False,Standard,SUP-004,900

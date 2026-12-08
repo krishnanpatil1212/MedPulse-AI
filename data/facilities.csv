@@ -1,0 +1,7 @@
+facility_id,facility_name,facility_type,region,latitude,longitude,cold_chain_capable,storage_capacity_units,bed_count
+FAC-001,Pune Central District Hospital,District Hospital,Pune Metro,18.5204,73.8567,True,45000,320
+FAC-002,Pimpri Community Health Center,Community Health Center,Pune North,18.6298,73.7997,True,22000,110
+FAC-003,Nashik Urban Referral Hospital,Urban Referral Hospital,Nashik,19.9975,73.7898,True,36000,240
+FAC-004,Sahyadri Rural Health Post,Rural Health Post,Pune Rural,18.7557,73.4091,False,8500,24
+FAC-005,Baramati Sub-District Clinic,Sub-District Clinic,Baramati,18.1517,74.5775,True,15000,65
+FAC-006,Konkan Coastal Clinic,Primary Health Clinic,Raigad Coast,18.2345,73.0586,True,12000,40
